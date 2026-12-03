@@ -30,7 +30,7 @@ Bootcamp-SQL/
 │   └── Shirt_datab.sql
 ├── Section 7/
 │   ├── C_len.sql
-│   ├── Excersise.sql
+│   ├── Exercise.sql
 │   ├── S_insert.sql
 │   ├── conca.sql
 │   ├── library.sql
@@ -39,13 +39,13 @@ Bootcamp-SQL/
 ├── Section 8/
 │   ├── Like.sql
 │   ├── distinct.sql
-│   ├── excersise.sql
+│   ├── exercise.sql
 │   ├── limits.sql
 │   ├── order_by.sql
 │   └── refinining_selection.sql
 ├── Section 9/
 │   ├── avg.sql
-│   ├── excersise.sql
+│   ├── exercise.sql
 │   ├── group_by.sql
 │   ├── min_max.sql
 │   ├── min_max_gb.sql
@@ -62,7 +62,7 @@ Bootcamp-SQL/
 │   ├── and.sql
 │   ├── bteween.sql
 │   ├── case_statements.sql
-│   ├── excersise.sql
+│   ├── exercise.sql
 │   ├── greater_than.sql
 │   ├── in.sql
 │   ├── lesser_than.sql
@@ -74,15 +74,24 @@ Bootcamp-SQL/
 │   ├── multiple_column_contrains.sql
 │   ├── named_constrains.sql
 │   └── unique_contraict.sql
-└── Section 13/
-    ├── Cross_join.sql
-    ├── Foreign_key.sql
-    ├── delete_cascade.sql
-    ├── excercise.sql
-    ├── inner_join.sql
-    ├── inner_join_group_by.sql
-    ├── left_join.sql
-    └── right_join.sql
+├── Section 13/
+│   ├── Cross_join.sql
+│   ├── Foreign_key.sql
+│   ├── delete_cascade.sql
+│   ├── exercise.sql
+│   ├── inner_join.sql
+│   ├── inner_join_group_by.sql
+│   ├── left_join.sql
+│   └── right_join.sql
+└── Section 14/
+    ├── avg_exersice.sql
+    ├── exercise_4.sql
+    ├── exercise_6.sql
+    ├── exercise_7.sql
+    ├── exersise_1.sql
+    ├── genre.sql
+    ├── many_to_many.sql
+    └── reviews_reviewers.sql
 ```
 
 Each section contains SQL practice files. Open and run them in a MySQL client; some exercises may depend on tables created in earlier files.
