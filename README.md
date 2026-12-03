@@ -4,36 +4,9 @@
 ![SQL](https://img.shields.io/badge/SQL-Database%20Querying-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge)
 
-A personal repository documenting my progress, exercises, and SQL practice while completing **The Ultimate MySQL Bootcamp: Go from SQL Beginner to Expert** by Colt Steele on Udemy.
+A personal collection of notes and SQL exercises from **The Ultimate MySQL Bootcamp: Go from SQL Beginner to Expert** by Colt Steele on Udemy.
 
-## About the Course
-
-This course focuses on learning SQL and MySQL from the fundamentals through more advanced database concepts and practical data analysis.
-
-The course covers topics including:
-
-- SQL fundamentals
-- MySQL 8.x
-- Databases and tables
-- Data types
-- INSERT, SELECT, UPDATE and DELETE
-- CRUD operations
-- Primary keys and constraints
-- String functions
-- Filtering and refining queries
-- Aggregate functions
-- GROUP BY
-- Subqueries
-- Date and time functions
-- JOINs
-- Database relationships
-- Views
-- Window functions
-- Working with real-world datasets
-- SQL-based data analysis and reporting
-
-Course:  
-https://www.udemy.com/course/the-ultimate-mysql-bootcamp-go-from-sql-beginner-to-expert/
+Course: [The Ultimate MySQL Bootcamp](https://www.udemy.com/course/the-ultimate-mysql-bootcamp-go-from-sql-beginner-to-expert/)
 
 ## Repository Structure
 
@@ -41,35 +14,75 @@ The repository is organized by course section:
 
 ```text
 Bootcamp-SQL/
-│
 ├── Section 2/
-│   └── SQL exercises
-│
+│   └── sys.sql
 ├── Section 3/
-│   └── SQL exercises
-│
+│   └── animals.sql
 ├── Section 4/
-│   └── SQL exercises
-│
+│   ├── EJERCICIO1.sql
+│   ├── PKey.sql
+│   ├── PracticeS4.sql
+│   ├── animals_ins.sql
+│   └── deafault_v.sql
 ├── Section 5/
-│   └── SQL exercises
-│
+│   └── RUD.sql
 ├── Section 6/
-│   └── SQL exercises
-│
+│   └── Shirt_datab.sql
 ├── Section 7/
-│   └── SQL exercises
-│
+│   ├── C_len.sql
+│   ├── Excersise.sql
+│   ├── S_insert.sql
+│   ├── conca.sql
+│   ├── library.sql
+│   ├── replac.sql
+│   └── up_low.sql
 ├── Section 8/
-│   └── SQL exercises
-│
+│   ├── Like.sql
+│   ├── distinct.sql
+│   ├── excersise.sql
+│   ├── limits.sql
+│   ├── order_by.sql
+│   └── refinining_selection.sql
 ├── Section 9/
-│   └── SQL exercises
-│
-└── Section 10/
-    ├── curdate.sql
-    ├── date_func.sql
-    ├── datetime.sql
-    ├── exercise_10.sql
-    ├── format_date.sql
-    └── time_fun.sql
+│   ├── avg.sql
+│   ├── excersise.sql
+│   ├── group_by.sql
+│   ├── min_max.sql
+│   ├── min_max_gb.sql
+│   ├── subqueries.sql
+│   └── sum.sql
+├── Section 10/
+│   ├── curdate.sql
+│   ├── date_func.sql
+│   ├── datetime.sql
+│   ├── exercise_10.sql
+│   ├── format_date.sql
+│   └── time_fun.sql
+├── Section 11/
+│   ├── and.sql
+│   ├── bteween.sql
+│   ├── case_statements.sql
+│   ├── excersise.sql
+│   ├── greater_than.sql
+│   ├── in.sql
+│   ├── lesser_than.sql
+│   ├── not_equal.sql
+│   ├── not_like.sql
+│   └── or.sql
+├── Section 12/
+│   ├── check_constrains.sql
+│   ├── multiple_column_contrains.sql
+│   ├── named_constrains.sql
+│   └── unique_contraict.sql
+└── Section 13/
+    ├── Cross_join.sql
+    ├── Foreign_key.sql
+    ├── delete_cascade.sql
+    ├── excercise.sql
+    ├── inner_join.sql
+    ├── inner_join_group_by.sql
+    ├── left_join.sql
+    └── right_join.sql
+```
+
+Each section contains SQL practice files. Open and run them in a MySQL client; some exercises may depend on tables created in earlier files.
